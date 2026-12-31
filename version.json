@@ -1,1 +1,1 @@
-{"ok":true,"code":11,"name":"0.2.5","size":56498403,"time":"2026-12-31 10:49:00","apk":"https://github.com/mz2032/jinghua/releases/latest/download/JingHua.apk","note":"修复：遮罩语义反了导致补图乱纹理；改为裁切区推理；修完可继续涂抹并接续修；升级支持断点续传，装到一半返回不重复下载。"}
+{"code":12,"name":"0.3.0","size":56510691,"time":"2026-12-31 14:51:48","apk":"https://github.com/mz2032/jinghua/releases/latest/download/JingHua.apk"}
