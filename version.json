@@ -1,1 +1,1 @@
-{"code": 20, "name": "0.4.0", "size": 56514789, "time": "2027-01-01 18:40:00", "apk": "https://github.com/mz2032/jinghua/releases/latest/download/JingHua.apk", "note": "重建版测试包：修升级链路（GitHub 直连+镜像）、断点续传、授权返回复用已下包。"}
+{"code": 33, "name": "0.5.4", "size": 240023773, "apk": "https://github.com/mz2032/jinghua/releases/latest/download/JingHua.apk", "note": "\u4fee\u56fe\u8d28\u91cf\u4fee\u590d\uff08pad16+\u81a8\u80c0\u56de\u8d34\uff09\uff1b\u5347\u7ea7\u4e0b\u8f7d\u591a\u6e90\u81ea\u9002\u5e94\uff1bv0.5.6 \u8d77\u652f\u6301\u5c40\u57df\u7f51\u5347\u7ea7\u6e90\u4f18\u5148"}
